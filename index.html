@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Eclipse Frames | Precision Eyewear</title>
+    
+    <meta name="description" content="Discover Eclipse Frames. Premium, lightweight sunglasses engineered with titanium precision. Shop the Totality, Umbra, and Aphelion collections.">
+    <meta name="keywords" content="sunglasses, premium eyewear, eclipse frames, totality 01, umbra 01, aphelion 01, titanium sunglasses, performance shield">
+    <meta name="author" content="Eclipse Frames">
+    <meta property="og:title" content="Eclipse Frames | Precision Eyewear">
+    <meta property="og:description" content="Discover Eclipse Frames. Premium, lightweight sunglasses engineered with titanium precision.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0f0f11">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Skip to Content for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" aria-label="Eclipse Frames Home">ECLIPSE <span>FRAMES</span></a>
+            
+            <nav class="nav-links" aria-label="Main navigation">
+                <div class="nav-dropdown">
+                    <a href="#shop" class="nav-link" aria-haspopup="true" aria-expanded="false">Sunglasses</a>
+                    <div class="dropdown-menu" role="menu">
+                        <a href="#shop" role="menuitem">All Sunglasses</a>
+                        <a href="#shop" role="menuitem">Totality 01 (Lifestyle)</a>
+                        <a href="#shop" role="menuitem">Umbra 01 (Statement)</a>
+                        <a href="#shop" role="menuitem">Aphelion 01 (Performance)</a>
+                    </div>
+                </div>
+                <a href="technology.html" class="nav-link">Technology</a>
+                <a href="lookbook.html" class="nav-link">Lookbook</a>
+                <a href="#shop" class="nav-link">Gifts</a>
+                <a href="login.html" class="btn-nav">Sign In</a>
+                <a href="checkout.html" class="cart-icon" aria-label="View Shopping Cart">
+                    <i data-lucide="shopping-bag" aria-hidden="true"></i>
+                    <span id="cart-count" aria-live="polite">0</span>
+                </a>
+            </nav>
+
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+                <i data-lucide="menu" aria-hidden="true"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+        <button class="close-menu-btn" id="close-menu-btn" aria-label="Close menu">
+            <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+        <a href="#shop">Sunglasses</a>
+        <a href="technology.html">Technology</a>
+        <a href="lookbook.html">Lookbook</a>
+        <a href="login.html">Sign In</a>
+        <a href="checkout.html">Cart</a>
+    </div>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-split">
+                <div class="hero-text-panel">
+                    <span class="hero-kicker">THE ECLIPSE COLLECTION</span>
+                    <h1 class="hero-title metallic-text">PRECISION.<br>REIMAGINED.</h1>
+                    <p class="hero-description">Three distinct architectures. Uncompromising engineering. Whether lifestyle, statement, or performance, find your different light.</p>
+                    <div class="hero-cta-group">
+                        <a href="#shop" class="btn-primary">Shop the Collection</a>
+                        <a href="technology.html" class="btn-secondary">Explore Technology</a>
+                    </div>
+                </div>
+                <div class="hero-image-panel">
+                    <img src="images/hero.avif" alt="Eclipse Frames Premium Eyewear" class="hero-product-image">
+                    <div class="image-overlay-dark"></div>
+                    <div class="image-badge">
+                        <span class="badge-text">NEW ARRIVALS</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator" aria-hidden="true">
+                <span>Scroll to explore</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- Shop / Product Grid Section -->
+        <section class="shop-section" id="shop">
+            <div class="shop-header">
+                <div class="shop-header-left">
+                    <span class="section-kicker">01 / SHOP</span>
+                    <h2>THE COLLECTION</h2>
+                </div>
+                <div class="shop-controls">
+                    <div class="filter-group">
+                        <label for="filter-shape">Filter by:</label>
+                        <select id="filter-shape" class="filter-select" aria-label="Filter by frame shape">
+                            <option value="all">Frame Shape</option>
+                            <option value="lifestyle">Lifestyle / Everyday</option>
+                            <option value="statement">Fashion / Statement</option>
+                            <option value="performance">Performance</option>
+                        </select>
+                        <select id="filter-color" class="filter-select" aria-label="Filter by color">
+                            <option value="all">Color</option>
+                            <option value="black">Obsidian / Black</option>
+                            <option value="white">White</option>
+                            <option value="silver">Silver Trim</option>
+                            <option value="gold">Gold Trim</option>
+                        </select>
+                    </div>
+                    <div class="sort-group">
+                        <label for="sort-products" class="sr-only">Sort products</label>
+                        <select id="sort-products" class="filter-select" aria-label="Sort products">
+                            <option value="featured">Featured</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-grid" id="product-grid">
+                <!-- Totality 01 -->
+                <div class="product-card" data-shape="lifestyle" data-color="black white" data-price="280">
+                    <div class="product-image-wrapper">
+                        <img src="images/totality.avif" alt="Totality 01 Everyday Lifestyle Sunglasses" class="product-card-image">
+                        <div class="product-badge">LIFESTYLE</div>
+                        <button class="quick-add-btn" data-name="Totality 01" data-price="280" aria-label="Add Totality 01 to cart">Quick Add</button>
+                    </div>
+                    <div class="product-card-info">
+                        <h3 class="product-card-title">TOTALITY 01</h3>
+                        <p class="product-card-colorway">Obsidian Black / White</p>
+                        <p class="product-card-price">$280.00</p>
+                    </div>
+                </div>
+
+                <!-- Umbra 01 -->
+                <div class="product-card" data-shape="statement" data-color="black silver gold white" data-price="320">
+                    <div class="product-image-wrapper">
+                        <img src="images/umbra.avif" alt="Umbra 01 Statement Architectural Sunglasses" class="product-card-image">
+                        <div class="product-badge">STATEMENT</div>
+                        <button class="quick-add-btn" data-name="Umbra 01" data-price="320" aria-label="Add Umbra 01 to cart">Quick Add</button>
+                    </div>
+                    <div class="product-card-info">
+                        <h3 class="product-card-title">UMBRA 01</h3>
+                        <p class="product-card-colorway">Black / Gold Trim</p>
+                        <p class="product-card-price">$320.00</p>
+                    </div>
+                </div>
+
+                <!-- Aphelion 01 -->
+                <div class="product-card" data-shape="performance" data-color="black" data-price="350">
+                    <div class="product-image-wrapper">
+                        <img src="images/hero.avif" alt="Aphelion 01 Modular Performance Shield" class="product-card-image">
+                        <div class="product-badge">PERFORMANCE</div>
+                        <button class="quick-add-btn" data-name="Aphelion 01" data-price="350" aria-label="Add Aphelion 01 to cart">Quick Add</button>
+                    </div>
+                    <div class="product-card-info">
+                        <h3 class="product-card-title">APHELION 01</h3>
+                        <p class="product-card-colorway">Modular Shield System</p>
+                        <p class="product-card-price">$350.00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Detail / Size Guide Section (Totality 01 Specs) -->
+        <section class="pdp-section" id="pdp">
+            <div class="pdp-grid">
+                <div class="pdp-gallery">
+                    <img src="images/totality.avif" alt="Totality 01 Detail - Thick Temple and Crescent Logo" class="pdp-main-image">
+                </div>
+                <div class="pdp-info">
+                    <span class="pdp-kicker">FEATURED MODEL</span>
+                    <h2 class="pdp-title">TOTALITY 01</h2>
+                    <p class="pdp-price">$280.00</p>
+                    <p class="pdp-description" style="color: var(--text-secondary); margin-bottom: 2rem;">Everyday, redefined. A full-rim lifestyle frame featuring a continuous chassis and a thick-forward temple with a quick vertical taper. The crescent mark is subtly placed near the hinge.</p>
+                    
+                    <div class="pdp-colorway-selector">
+                        <p id="colorway-label">Colorway: <span>Obsidian (Black)</span></p>
+                        <div class="colorway-dots" role="radiogroup" aria-labelledby="colorway-label">
+                            <button class="color-dot black active" role="radio" aria-checked="true" aria-label="Obsidian Black" data-colorway="Obsidian (Black)"></button>
+                            <button class="color-dot white" role="radio" aria-checked="false" aria-label="White" data-colorway="White"></button>
+                        </div>
+                    </div>
+
+                    <button class="btn-primary add-to-cart-pdp" data-name="Totality 01" data-price="280">Add to Cart</button>
+
+                    <!-- Size Guide Accordion -->
+                    <div class="pdp-accordion">
+                        <div class="accordion-item">
+                            <button class="accordion-header" aria-expanded="false" aria-controls="accordion-content-1">
+                                <span>Size & Fit Dimensions</span>
+                                <i data-lucide="chevron-down" aria-hidden="true"></i>
+                            </button>
+                            <div class="accordion-content" id="accordion-content-1">
+                                <p>Lens Width: 54 mm</p>
+                                <p>Bridge Width: 18 mm</p>
+                                <p>Temple Length: 145 mm</p>
+                                <p>Lens Height: ~40 mm</p>
+                                <p class="size-note">Fit: Unisex, medium to medium-large.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header" aria-expanded="false" aria-controls="accordion-content-2">
+                                <span>Architecture & Materials</span>
+                                <i data-lucide="chevron-down" aria-hidden="true"></i>
+                            </button>
+                            <div class="accordion-content" id="accordion-content-2">
+                                <p>Concealed/recessed conventional hinge architecture. No exposed front hardware. Integrated frame-material nose pads. Base 4 / low curvature lenses.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="footer-cta">
+                <h2 class="metallic-text">A DIFFERENT LIGHT.<br>SAME YOU.</h2>
+                <a href="#shop" class="btn-primary cta-btn">Secure Your Pair</a>
+            </div>
+            <div class="footer-links">
+                <a href="login.html">Customer Login</a>
+                <a href="admin.html">Admin Portal</a>
+                <a href="technology.html">Technology</a>
+                <a href="lookbook.html">Lookbook</a>
+            </div>
+            <p class="copyright">&copy; 2025 Eclipse Frames. All rights reserved.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
