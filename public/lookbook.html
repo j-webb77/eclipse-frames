@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Lookbook | Eclipse Frames</title>
+    <meta name="description" content="View the Eclipse Frames Lookbook. Worn in the shadows of Paris, Tokyo, and New York.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" aria-label="Eclipse Frames Home">ECLIPSE <span>FRAMES</span></a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html#shop" class="nav-link">Shop</a>
+                <a href="technology.html" class="nav-link">Technology</a>
+                <a href="lookbook.html" class="nav-link" aria-current="page">Lookbook</a>
+                <a href="login.html" class="btn-nav">Sign In</a>
+                <a href="checkout.html" class="cart-icon" aria-label="View Shopping Cart">
+                    <i data-lucide="shopping-bag" aria-hidden="true"></i>
+                    <span id="cart-count" aria-live="polite">0</span>
+                </a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+                <i data-lucide="menu" aria-hidden="true"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+        <button class="close-menu-btn" id="close-menu-btn" aria-label="Close menu">
+            <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+        <a href="index.html#shop">Shop</a>
+        <a href="technology.html">Technology</a>
+        <a href="lookbook.html">Lookbook</a>
+        <a href="login.html">Sign In</a>
+        <a href="checkout.html">Cart</a>
+    </div>
+
+    <main id="main-content" class="lookbook-page">
+        <section class="page-hero">
+            <span class="section-kicker">EDITORIAL</span>
+            <h1 class="page-title metallic-text">WORN IN<br>THE SHADOWS.</h1>
+            <p class="page-subtitle">Seen on the streets of Paris, Tokyo, and New York. The Eclipse collection transitions seamlessly from daylight to dusk.</p>
+        </section>
+
+        <section class="lookbook-gallery">
+            <div class="lookbook-item large">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1500&auto=format&fit=crop" alt="Model wearing Eclipse Frames in an urban setting">
+                <div class="lookbook-caption">
+                    <h3>THE URBAN SHIELD</h3>
+                    <p>Aphelion 01 in Obsidian</p>
+                </div>
+            </div>
+            <div class="lookbook-item">
+                <img src="https://images.unsplash.com/photo-1508296695146-257a814070b4?q=80&w=1000&auto=format&fit=crop" alt="Close up of Eclipse Frames">
+                <div class="lookbook-caption">
+                    <h3>ARCHITECTURAL LINES</h3>
+                    <p>Umbra 01 in Black/Gold</p>
+                </div>
+            </div>
+            <div class="lookbook-item">
+                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?q=80&w=1000&auto=format&fit=crop" alt="Model looking away wearing sunglasses">
+                <div class="lookbook-caption">
+                    <h3>EVERYDAY REFINED</h3>
+                    <p>Totality 01 in White</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="lookbook-cta">
+             <h2>FIND YOUR SHADOW.</h2>
+             <a href="index.html#shop" class="btn-primary">Shop the Collection</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-links">
+            <a href="login.html">Customer Login</a>
+            <a href="admin.html">Admin Portal</a>
+            <a href="technology.html">Technology</a>
+            <a href="lookbook.html">Lookbook</a>
+        </div>
+        <p class="copyright">&copy; 2025 Eclipse Frames. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
